@@ -1,0 +1,12 @@
+beautifulsoup4
+geneticalgorithm
+ipykernel
+jupyter
+joblib
+matplotlib
+nltk
+numpy
+pandas
+scikit-learn
+seaborn
+wordcloud
